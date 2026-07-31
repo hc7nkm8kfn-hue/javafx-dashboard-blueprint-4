@@ -1,0 +1,6 @@
+{
+  "name": "AquaCast - Reservoir Level Forecaster",
+  "description": "A modern desktop application interface for predicting reservoir levels and depletion dates using Moving Average algorithms based on El Niño rainfall data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
